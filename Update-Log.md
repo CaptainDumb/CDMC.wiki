@@ -9,4 +9,7 @@
 
 * i think only number version changed lol
 
-0.1 Alpha 3
+0.1 Alpha 3 `Testing: 01/16` `Release: 01/17` `Source: 01/20`
+***
+
+* Added an test song, with wrong charting lmao, i need to polish it up in a3.5

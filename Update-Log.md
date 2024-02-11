@@ -19,3 +19,8 @@
 
 * Added 4 New Songs, none of which are playable lol
 * there is high chance Alpha 5 will drop today too
+***
+
+0.1 Alpha 5 `Release 02/11`
+
+* Updated Engine from Alpha to Beta (1444)
